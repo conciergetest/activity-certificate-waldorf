@@ -78,7 +78,7 @@ st.markdown("""
 # ENCABEZADO
 # ============================================================
 st.markdown('<p class="main-header">ACTIVITY CERTIFICATE</p>', unsafe_allow_html=True)
-st.markdown('<p class="sub-header">X WALDORF ASTORIA COSTA RICA · PUNTA CACIQUE</p>', unsafe_allow_html=True)
+st.markdown('<p class="sub-header">WALDORF ASTORIA COSTA RICA · PUNTA CACIQUE</p>', unsafe_allow_html=True)
 
 st.divider()
 
